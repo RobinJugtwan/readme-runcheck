@@ -1,0 +1,21 @@
+{
+  "name": "readme-runcheck",
+  "version": "0.1.0",
+  "description": "Catch missing package scripts in Markdown without running commands.",
+  "license": "MIT",
+  "bin": {
+    "readme-runcheck": "cli.mjs"
+  },
+  "exports": "./check.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node cli.mjs README.md CONTRIBUTING.md"
+  },
+  "files": [
+    "cli.mjs",
+    "check.mjs"
+  ]
+}
